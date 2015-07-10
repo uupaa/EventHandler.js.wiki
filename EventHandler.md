@@ -73,7 +73,7 @@ event.on("load", handleEvent3);
 EventHandler#off(type:EventTypeString, handler:Function = null):void は type と handler のペアを削除します
 
 
-handler を省略した場合は、その type に登録されている全ての handler を全て削除します。
+handler を省略した場合は、type に登録されている全ての handler を全て削除します。
 
 
 ```js
