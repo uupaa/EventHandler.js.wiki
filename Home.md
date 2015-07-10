@@ -13,7 +13,7 @@ var event = new EventHandler(["EventTypeA", "EventTypeB"]);
 
 event.on("EventTypeA", a1);
 event.on("EventTypeA", a2);
-event.fire("EventTypeA", { foo: 1 });
+event.fire("EventTypeA", { foo: 1 }); // call a1 and a2 functions with event.detail = { foo: 1 }
 event.clear();
 ```
 
