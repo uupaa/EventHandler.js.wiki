@@ -9,15 +9,15 @@ function a2(event) {
     console.log("call a2. detail: " + JSON.stringify(event.detail));
 }
 
-var event = new EventHandler(["EventTypeA", "EventTypeB"]);
+var event = new EventHandler(["type-a", "type-b"]);
 
-event.on("EventTypeA", a1);
-event.on("EventTypeA", a2);
-event.fire("EventTypeA", { foo: 1 }); // call a1 and a2 functions with event.detail = { foo: 1 }
-event.know("EventTypeB"); // -> true
-event.list("EventTypeA"); // -> [a1, a2]
-event.off("EventTypeA");  // remove a1 and a2 event handler
-event.clear();            // clear all event handler
+event.on("type-a", a1);
+event.on("type-a", a2);
+event.fire("type-a", { foo: 1 }); // call a1 and a2 functions with event.detail = { foo: 1 }
+event.know("type-b"); // -> true
+event.list("type-a"); // -> [a1, a2]
+event.off("type-a");  // remove a1 and a2 event handler
+event.clear();        // clear all event handler
 ```
 
 
