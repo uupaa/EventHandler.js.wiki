@@ -2,19 +2,19 @@ EventHandler.js は、DOM の addEventListener, removeEventListener を抽象化
 DOM のイベントハンドラによく似た機能を、ライブラリに導入することができます。
 
 ```js
-    function a1(event) {
-        console.log("call a1. detail: " + JSON.stringify(event.detail));
-    }
-    function a2(event) {
-        console.log("call a2. detail: " + JSON.stringify(event.detail));
-    }
+function a1(event) {
+    console.log("call a1. detail: " + JSON.stringify(event.detail));
+}
+function a2(event) {
+    console.log("call a2. detail: " + JSON.stringify(event.detail));
+}
 
-    var event = new EventHandler(["EventTypeA", "EventTypeB"]);
+var event = new EventHandler(["EventTypeA", "EventTypeB"]);
 
-    event.on("EventTypeA", a1);
-    event.on("EventTypeA", a2);
-    event.fire("EventTypeA", { foo: 1 });
-    event.clear();
+event.on("EventTypeA", a1);
+event.on("EventTypeA", a2);
+event.fire("EventTypeA", { foo: 1 });
+event.clear();
 ```
 
 
