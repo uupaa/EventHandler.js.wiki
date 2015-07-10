@@ -41,7 +41,7 @@ event.fire("load", { from: "script" }); // 自分で呼ぶこともできます
 EventHandler#on(type:EventTypeString, handler:Function):void は type と handler のペアを登録します。
 
 全く同じ type と handler の組み合わせは複数登録できません、
-([この動作は、DOM Lv3 addEventListener の仕様です](https://developer.mozilla.org/ja/docs/Web/API/EventTarget.addEventListener#Multiple_identical_event_listeners))
+([この動作は、DOM Lv3 addEventListener の仕様に合わせています](https://developer.mozilla.org/ja/docs/Web/API/EventTarget.addEventListener#Multiple_identical_event_listeners))
 
 ```js
 function handleEvent(event) { console.log(event.type); } // 3回呼ばれそうですが、実際には1回しか呼ばれません
