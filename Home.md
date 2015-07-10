@@ -14,7 +14,7 @@ var event = new EventHandler(["EventTypeA", "EventTypeB"]);
 event.on("EventTypeA", a1);
 event.on("EventTypeA", a2);
 event.fire("EventTypeA", { foo: 1 }); // call a1 and a2 functions with event.detail = { foo: 1 }
-event.has("EventTypeB");  // -> true
+event.know("EventTypeB"); // -> true
 event.list("EventTypeA"); // -> [a1, a2]
 event.off("EventTypeA");  // remove a1 and a2 event handler
 event.clear();            // clear all event handler
