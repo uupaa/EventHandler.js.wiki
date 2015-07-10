@@ -24,7 +24,7 @@ event.clear();            // clear all event handler
 ## EventHandler の特徴
 
 - window や DOM 以外にも利用できます
-    - addEventListener を持つオブジェクトをターゲットに指定すると、addEventListener, removeEventListener, dispatchEvent を内部で使用します
+    - addEventListener を持つオブジェクトをターゲットに指定すると、addEventListener, removeEventListener, dispatchEvent を使用します
 - [`new EventHandler(eventTypes)`](EventHandler#new-eventhandler)で取り扱うイベントタイプを明記してから使用します 
 - [on](EventHandler#eventhandlerprototypeon)/[off](EventHandler#eventhandlerprototypeoff) でイベントハンドラを設定/解除できます
 - [EventHandler#list](EventHandler#eventhandlerprototypelist) でイベントハンドラを列挙できます
