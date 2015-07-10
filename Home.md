@@ -1,4 +1,4 @@
-EventHandler.js は、DOM の addEventListener, removeEventListener を抽象化し汎用性を持たせたものです。  
+EventHandler.js は、DOM の addEventListener, removeEventListener, dispatchEvent を抽象化し汎用性を持たせたものです。  
 DOM のイベントハンドラによく似た機能を、ライブラリに導入することができます。
 
 ```js
